@@ -1,0 +1,74 @@
+i am tired.	je suis fatigué.
+i am happy.	je suis heureux.
+you are sad.	tu es triste.
+he is tall.	il est grand.
+she is small.	elle est petite.
+we are tired.	nous sommes fatigués.
+they are tired.	ils sont fatigués.
+they are happy.	ils sont heureux.
+you are happy.	tu es heureux.
+she is happy.	elle est heureuse.
+he is sad.	il est triste.
+we are happy.	nous sommes heureux.
+i eat an apple.	je mange une pomme.
+you eat bread.	tu es en train de manger du pain.
+you eat bread.	tu manges du pain.
+he eats rice.	il mange du riz.
+she eats an orange.	elle mange une orange.
+we eat cheese.	nous mangeons du fromage.
+they eat fruits.	ils mangent des fruits.
+i drink water.	je bois de l'eau.
+he drinks milk.	il boit du lait.
+they drink tea.	ils boivent du thé.
+i go to school.	je vais à l'école.
+you go to the market.	tu vas au marché.
+he goes home.	il va à la maison.
+she goes to the bank.	elle va à la banque.
+we go to work.	nous allons au travail.
+they go to the library.	ils vont à la bibliothèque.
+i go to the library.	je vais à la bibliothèque.
+we go home.	nous allons à la maison.
+they go home.	ils vont à la maison.
+i like this book.	j'aime ce livre.
+you like this movie.	tu aimes ce film.
+he likes music.	il aime la musique.
+she likes flowers.	elle aime les fleurs.
+we like sports.	nous aimons le sport.
+they like to travel.	ils aiment voyager.
+i like the cat.	j'aime le chat.
+she likes the dog.	elle aime le chien.
+we like the dog.	nous aimons le chien.
+they like the cat.	ils aiment le chat.
+the dog is black.	le chien est noir.
+the cat is white.	le chat est blanc.
+the car is red.	la voiture est rouge.
+the sky is blue.	le ciel est bleu.
+the weather is nice today.	il fait beau aujourd'hui.
+it is raining outside.	il pleut dehors.
+it is cold today.	il fait froid aujourd'hui.
+i speak french.	je parle français.
+you speak english.	tu parles anglais.
+he understands the lesson.	il comprend la leçon.
+she learns spanish.	elle apprend l'espagnol.
+we speak english.	nous parlons anglais.
+they speak french.	ils parlent français.
+we want coffee.	nous voulons du café.
+i want tea.	je veux du thé.
+they are looking for a job.	ils cherchent un emploi.
+it is a beautiful day.	c'est une belle journée.
+can i help you ?	je peux t'aider ?
+how are you ?	comment vas-tu ?
+what is your name ?	quel est ton nom ?
+where is the book ?	où est le livre ?
+who is this man ?	qui est cet homme ?
+why are you late ?	pourquoi es-tu en retard ?
+how much does it cost ?	combien ça coûte ?
+where is the car ?	où est la voiture ?
+it is noon.	il est midi.
+i must leave.	je dois partir.
+she lives in Paris.	elle habite à Paris.
+they work together.	ils travaillent ensemble.
+we work together.	nous travaillons ensemble.
+we read a book.	nous lisons un livre.
+i am watching television.	je regarde la télévision.
+she is watching a movie.	elle regarde un film.
